@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>صفحة بحثية — أساسيات تطوير الويب</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>بحث حول أساسيات تطوير الويب الحديث</h1>
+      <p>إعداد الطالبة: مريم فوزي علي محمد علوان | الرقم الجامعي: ٢٥٠٠٠٤٧ — التكليف النهائي</p>
+
+      <div class="controls">
+        <button type="button" id="welcomeBtn" class="btn-welcome">
+          رسالة ترحيب
+        </button>
+        <button type="button" id="themeBtn" class="btn-theme">
+          تغيير نمط الألوان
+        </button>
+        <button type="button" id="toggleSectionBtn" class="btn-toggle">
+          إخفاء / إظهار قسم المقارنة
+        </button>
+      </div>
+
+      <div id="welcomeMessage" class="welcome-box" role="status" aria-live="polite"></div>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>مقدمة البحث</h2>
+        <p>
+          يعتمد بناء صفحات الويب التفاعلية على تكامل ثلاث لغات أساسية: <strong>HTML</strong>
+          لبناء هيكل المحتوى، و<strong>CSS</strong> لتنسيق الشكل والمظهر، و<strong>JavaScript</strong>
+          لإضافة السلوك والتفاعل المباشر مع المستخدم.
+        </p>
+        <p>
+          الاهتمام بوضوح الخطوط، وتباعد الأسطر، وتناسق الألوان يجعل قراءة المقالات البحثية
+          أسهل وأكثر راحة على مختلف الأجهزة.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>النقاط المحورية</h2>
+        <ul>
+          <li>تنظيم العناصر الدلالية داخل الصفحة لسهولة القراءة والصيانة.</li>
+          <li>اختيار ألوان متباينة تراعي راحة العين في القراءة الطويلة.</li>
+          <li>إضافة عناصر تفاعلية خفيفة تخدم تجربة الزائر دون تعقيد.</li>
+        </ul>
+        <img
+          src="images/diagram.png"
+          alt="مخطط توضيحي لتكامل تقنيات الويب"
+          class="research-image"
+        />
+        <p class="caption">شكل توضيحي يربط بين بنية الصفحة والتنسيق والتفاعل.</p>
+      </section>
+
+      <section id="comparisonSection" class="card">
+        <h2>مقارنة سريعة بين الأدوات الأساسية</h2>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>التقنية</th>
+                <th>الدور الأساسي</th>
+                <th>مثال عملي</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>HTML</td>
+                <td>تحديد البنية والمحتوى</td>
+                <td>العناوين، الفقرات، الجداول، الأزرار</td>
+              </tr>
+              <tr>
+                <td>CSS</td>
+                <td>التنسيق البصري والتخطيط</td>
+                <td>الألوان، الهوامش، الخطوط، التجاوب</td>
+              </tr>
+              <tr>
+                <td>JavaScript</td>
+                <td>التفاعل وتحديث الصفحة</td>
+                <td>رسائل الترحيب، تبديل الأنماط، إظهار الأقسام</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>إعداد: مريم فوزي علي محمد علوان (٢٥٠٠٠٤٧) © 2026 — التكليف النهائي</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
